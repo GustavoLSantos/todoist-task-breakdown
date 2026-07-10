@@ -1,0 +1,31 @@
+{
+  "name": "todoist-task-breakdown-mcp",
+  "version": "1.0.0",
+  "description": "Servidor MCP que conecta o Todoist a assistentes como Claude, permitindo listar projetos e quebrar tarefas grandes em subtarefas diretamente no Todoist.",
+  "main": "build/index.js",
+  "type": "module",
+  "bin": {
+    "todoist-task-breakdown-mcp": "build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "start": "node build/index.js",
+    "test:manual": "npm run build && node build/test-client.js"
+  },
+  "keywords": ["mcp", "model-context-protocol", "todoist", "claude"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GustavoLSantos/todoist-task-breakdown.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "dotenv": "^17.4.2",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "typescript": "^7.0.2"
+  }
+}
